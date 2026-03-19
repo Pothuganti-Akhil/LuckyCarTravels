@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KSR and VSR Lucky Car Travels - Inkollu, Bapatla</title>
+    <style>
+        /* CSS STYLES */
+        :root {
+            --primary-color: #003366; /* Deep blue for trust */
+            --secondary-color: #fca311; /* Golden yellow for 'Lucky' */
+            --text-color: #333;
+            --background-color: #f4f4f4;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--background-color);
+        }
+
+        /* 1. HEADER & NAV */
+        header {
+            background: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 500;
+        }
+
+        .cta-call {
+            background-color: var(--primary-color);
+            color: white !important;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+
+        /* 2. HERO SECTION */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('logo.png') no-repeat center center/cover; /* Replace hero-car.jpg with your image */
+            color: white;
+            text-align: center;
+            padding: 6rem 5%;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        /* 3. FLEET SECTION */
+        .fleet {
+            padding: 4rem 5%;
+            text-align: center;
+        }
+
+        .fleet-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .fleet-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .fleet-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .seater-icon {
+            font-size: 3rem;
+            color: var(--secondary-color);
+        }
+
+        /* 4. OWNERS/TRUST SECTION */
+        .trust {
+            background: white;
+            padding: 4rem 5%;
+            text-align: center;
+        }
+
+        /* 5. FOOTER */
+        footer {
+            background: var(--primary-color);
+            color: rgba(255,255,255,0.8);
+            padding: 2rem 5%;
+            text-align: center;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            nav ul { display: none; } /* Basic hidden menu for mobile, needs JS for toggle */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">KSR & VSR Lucky Car Travels</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#fleet">Our Fleet</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="tel:9989515509" class="cta-call">Call: 9989515509</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Reliable Travels in Bapatla</h1>
+        <p>Comfortable journeys with Kari Srinivas Rao & Vankayalapati Sreedhar Rao.</p>
+    </section>
+
+    <section class="fleet" id="fleet">
+        <h2>Available Vehicles</h2>
+        <div class="fleet-grid">
+            <div class="fleet-card">
+                <div class="seater-icon">🚗</div>
+                <h3>4 Seater</h3>
+                <p>Perfect for quick city trips.</p>
+            </div>
+            <div class="fleet-card">
+                <div class="seater-icon">🚙</div>
+                <h3>7 Seater</h3>
+                <p>Comfortable family SUVs.</p>
+            </div>
+            <div class="fleet-card">
+                <div class="seater-icon">🚌</div>
+                <h3>11 Seater</h3>
+                <p>Spacious group travel.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="trust">
+        <h2>Experience You Can Trust</h2>
+        <p>Managed by <strong>Kari Srinivas Rao</strong> & <strong>Vankayalapati Sreedhar Rao</strong>. Your safety is our priority in Inkollu.</p>
+    </section>
+
+    <footer id="contact">
+        <p>Contact: 9989515509 | Address: Inkollu, Bapatla district.</p>
+        <p>&copy; 2023 KSR & VSR Lucky Car Travels. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
